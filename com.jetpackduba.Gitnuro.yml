@@ -32,13 +32,13 @@ modules:
       - type: file
         path: gitnuro
       - type: file
-        url: https://github.com/JetpackDuba/Gitnuro/releases/download/2.1.0/Gitnuro-linux-x86_64-2.1-2.1.0.jar
-        sha256: e0da4a2ab1af8fd5ba78c5ec017258328209e6fbdc062970b4d3394be0237ee7
+        url: https://github.com/JetpackDuba/Gitnuro/releases/download/2.2.0/Gitnuro-linux-x86_64-2.2-2.2.0.jar
+        sha256: b40c0e25e38b9443308ecf6d332c328c868246e9494769eb0d902260d2eb133f
         only-arches: [x86_64]
         dest-filename: Gitnuro.jar
       - type: file
-        url: https://github.com/JetpackDuba/Gitnuro/releases/download/2.1.0/Gitnuro-linux-arm_aarch64-2.1-2.1.0.jar
-        sha256: 020fcbf1ee85dff431c9d728bdf7047ef74848008b6df302111905be9292f49c
+        url: https://github.com/JetpackDuba/Gitnuro/releases/download/2.2.0/Gitnuro-linux-arm_aarch64-2.2-2.2.0.jar
+        sha256: f45a64e91e8a32cb92ea80ae93e38cb469406a6a5ddca453ea50f16fbb2511ab
         only-arches: [aarch64]
         dest-filename: Gitnuro.jar
       - type: file

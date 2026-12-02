@@ -21,8 +21,23 @@
 		</screenshot>
 	</screenshots>
 	<releases>
+		<release version="2.2.0" date="2026-02-02">
+			<url>https://github.com/JetpackDuba/Gitnuro/releases/tag/2.2.0</url>
+			<description>
+				<p>Changes and fixes</p>
+				<ul>
+					<li>Updated dependencies with security vulnerabilities.</li>
+					<li>Fixed failed hook now not showing the hook's name.</li>
+					<li>Fixed branches and tags not being refreshed after a fetch all.</li>
+					<li>Fixed Gitnuro not running some actions in flatpak sandbox. Includes Git-LFS, git-credential-manager, hooks.</li>
+					<li>Fixed diff of staged element not being closed after successful commit</li>
+					<li>Fixed rebase interactive pane not being shown if diff was previously selected</li>
+					<li>Fixed scroll state not being reset when changing diffs</li>
+				</ul>
+			</description>
+		</release>
 		<release version="2.1.0" date="2026-11-01">
-			<url>https://github.com/JetpackDuba/Gitnuro/releases/tag/2.0.0</url>
+			<url>https://github.com/JetpackDuba/Gitnuro/releases/tag/2.1.0</url>
 			<description>
 			<p>Changes and fixes</p>
 			<ul>
