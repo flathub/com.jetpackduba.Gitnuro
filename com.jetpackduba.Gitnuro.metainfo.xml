@@ -21,7 +21,23 @@
 		</screenshot>
 	</screenshots>
 	<releases>
-		<release version="2.2.0" date="2026-02-02">
+		<release version="2.3.0" date="2026-12-17">
+			<url>https://github.com/JetpackDuba/Gitnuro/releases/tag/2.3.0</url>
+			<description>
+				<p>Changes and fixes</p>
+				<ul>
+					<li>Fixed using wrong SSH password wouldn't trigger password input dialog again.</li>
+					<li>Bumped compose to 1.13.0 to fix "RootNodeOwner" crash.</li>
+					<li>Fixed status and log not being refreshed after submodule initialization.</li>
+					<li>Fixed dialog add submodule still visible after completion.</li>
+					<li>Fixed scroll to selected branch/tag was triggered on each tab change.</li>
+					<li>Fixed crash when rebasing results with submodule conflicts.</li>
+					<li>Fixed failing opening submodule from diff.</li>
+					<li>Fixed commits history search not focusing results.</li>
+				</ul>
+			</description>
+		</release>
+		<release version="2.2.0" date="2026-12-02">
 			<url>https://github.com/JetpackDuba/Gitnuro/releases/tag/2.2.0</url>
 			<description>
 				<p>Changes and fixes</p>
